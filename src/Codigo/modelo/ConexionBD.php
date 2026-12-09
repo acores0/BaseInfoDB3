@@ -1,10 +1,10 @@
 <?php
 class ConexionBD extends PDO {
 
-    private $host = "localhost";
+    private $host = "url_servidor";
     private $db = "baseinfodb3";
-    private $usuario = "arancha";
-    private $contrasinal = "Arancha25";
+    private $usuario = "usuario";
+    private $contrasinal = "contraseña";
     private $dsn;
 
     public function __construct() {

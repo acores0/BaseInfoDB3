@@ -1,5 +1,5 @@
 # BaseInfoDB3
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![SASS](https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)  
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![SASS](https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) ![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white)  
 Aplicación web de gestión destinada a facilitar la comunicación entre una empresa vitivinícola y sus proveedores de uva.
 
 
@@ -8,12 +8,9 @@ Aplicación web de gestión destinada a facilitar la comunicación entre una emp
 - [Objetivos del proyecto](#objetivos-del-proyecto)
 - [Funcionalidades principales](#funcionalidades-principales)
 - [Uso de la aplicación](#uso-de-la-aplicación)
-- [Tecnologías utilizadas](#tecnologías-utilizadas)
+- [Tecnologías utilizadas](#️-tecnologías-utilizadas)
 - [Capturas de pantalla](#capturas-de-pantalla)
 - [Instalación y ejecución](#instalación-y-ejecución)
-    - [Requisitos de software](#requisitos-de-software)
-    - [Instalación y puesta en marcha](#instalación-y-puesta-en-marcha)
-    - [Acceso a la aplicación con datos de prueba](#acceso-a-la-aplicación-con-datos-de-prueba)
 - [Autoría](#autoría)
 
 
@@ -70,9 +67,13 @@ Los principaless aspectos de su funcionamento son:
 |---|---|
 | PHP | Desarrollo de la lógica del servidor |
 | JavaScript | Funcionalidades e interacción en el cliente |
+| jQuery | Simplificación de JavaScript y manipulación del DOM para gestionar eventos, efectos e interacciones dinámicas. |
 | HTML5 | Estructura de la aplicación |
-| SASS	| Organización y gestión de estilos |
+| CSS3 | Diseño visual, presentación y estilos de la aplicación. |
+| SASS | Organización, reutilización y gestión avanzada de estilos CSS. |
 | MySQL	| Gestión, almacenamiento y consulta de la información de la aplicación. |
+| AJAX | Intercambio asíncrono de información entre el cliente y el servidor sin necesidad de recargar la página. |
+| JSON | Formato de intercambio de información entre el cliente y el servidor. |
 
 
 ## Capturas de pantalla
